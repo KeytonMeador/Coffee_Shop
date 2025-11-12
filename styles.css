@@ -1,0 +1,19 @@
+body{
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    margin: 0;
+    padding: 0 1rem;
+    color: #222;
+}
+header nav{ display:flex; gap:1rem; align-items:center; padding:1rem 0; }
+a { color: #0b5; text-decoration: none; }
+a:hover { text-decoration: underline; }
+table { border-collapse: collapse; width: 100%; max-width: 900px; }
+th, td { border: 1px solid #ccc; padding: 0.5rem 0.75rem; text-align: left; }
+th { background:#f6f6f6; }
+.status-available { color: green; font-weight:600; }
+.status-soldout { color: #b00; font-weight:600; }
+.container { max-width: 1000px; margin: 0 auto; padding: 1rem; }
+
+.sold-out-row { background: #faf0f0; color: #777; }
+
+header nav a { margin-right: 0.75rem; }
